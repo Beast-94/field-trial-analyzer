@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Field Trial Analyzer"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Kimani"
+    given-names: "Adrian Mating'i"
+    orcid: "https://orcid.org/0009-0004-6774-7376"
+repository-code: "https://github.com/Beast-94/field-trial-analyzer"
